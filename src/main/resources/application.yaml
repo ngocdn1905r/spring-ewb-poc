@@ -1,0 +1,15 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: spring-boot-docker
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://10.10.11.0:8080/realms/poc-realm
+logging:
+  level:
+    '[org.springframework.security]': DEBUG
+  file:
+    path: ./logs

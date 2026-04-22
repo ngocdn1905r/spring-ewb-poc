@@ -1,0 +1,428 @@
+2026-04-21T13:59:39.129+07:00  INFO 82249 --- [spring-boot-docker] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21T13:59:39.137+07:00  INFO 82249 --- [spring-boot-docker] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-04-21T13:59:43.421+07:00  INFO 83011 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : Starting SpringBootDockerApplicationTests using Java 21.0.10 with PID 83011 (started by louis in /Users/louis/Documents/bb-android/spring-poc/spring-boot-docker)
+2026-04-21T13:59:43.422+07:00  INFO 83011 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-04-21T13:59:43.717+07:00 DEBUG 83011 --- [spring-boot-docker] [Test worker] swordEncoderAuthenticationManagerBuilder : No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2026-04-21T13:59:43.749+07:00 DEBUG 83011 --- [spring-boot-docker] [Test worker] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CsrfFilter, LogoutFilter, OAuth2ProtectedResourceMetadataFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-04-21T13:59:43.777+07:00  INFO 83011 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : Started SpringBootDockerApplicationTests in 0.433 seconds (process running for 0.963)
+2026-04-21T13:59:51.306+07:00  INFO 83037 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : Starting SpringBootDockerApplicationKt v0.0.1-SNAPSHOT using Java 21.0.10 with PID 83037 (/Users/louis/Documents/bb-android/spring-poc/spring-boot-docker/build/libs/spring-boot-docker-0.0.1-SNAPSHOT.jar started by louis in /Users/louis/Documents/bb-android/spring-poc/spring-boot-docker)
+2026-04-21T13:59:51.307+07:00  INFO 83037 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : No active profile set, falling back to 1 default profile: "default"
+2026-04-21T13:59:51.546+07:00  INFO 83037 --- [spring-boot-docker] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-04-21T13:59:51.550+07:00  INFO 83037 --- [spring-boot-docker] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-21T13:59:51.550+07:00  INFO 83037 --- [spring-boot-docker] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21T13:59:51.562+07:00  INFO 83037 --- [spring-boot-docker] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 236 ms
+2026-04-21T13:59:51.735+07:00 DEBUG 83037 --- [spring-boot-docker] [main] swordEncoderAuthenticationManagerBuilder : No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2026-04-21T13:59:51.771+07:00 DEBUG 83037 --- [spring-boot-docker] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CsrfFilter, LogoutFilter, OAuth2ProtectedResourceMetadataFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-04-21T13:59:51.797+07:00  INFO 83037 --- [spring-boot-docker] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-04-21T13:59:51.806+07:00  INFO 83037 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : Started SpringBootDockerApplicationKt in 0.672 seconds (process running for 0.926)
+2026-04-21T13:59:54.682+07:00  INFO 83037 --- [spring-boot-docker] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21T13:59:54.682+07:00  INFO 83037 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-21T13:59:54.683+07:00  INFO 83037 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-04-21T13:59:54.687+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /api/hello
+2026-04-21T13:59:54.708+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : HTTP GET http://localhost:8080/realms/poc-realm/.well-known/openid-configuration
+2026-04-21T13:59:54.711+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Accept=[application/json, application/*+json]
+2026-04-21T13:59:54.736+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Response 200 OK
+2026-04-21T13:59:54.736+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Reading to [java.util.Map<java.lang.String, java.lang.Object>]
+2026-04-21T13:59:54.755+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : HTTP GET http://localhost:8080/realms/poc-realm/protocol/openid-connect/certs
+2026-04-21T13:59:54.755+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Accept=[text/plain, application/json, application/*+json, */*]
+2026-04-21T13:59:54.761+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Response 200 OK
+2026-04-21T13:59:54.761+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2026-04-21T13:59:54.783+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Failed to authenticate since the JWT was invalid
+2026-04-21T13:59:54.783+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.s.authentication.ProviderManager     : Authentication failed with provider JwtAuthenticationProvider since An error occurred while attempting to decode the Jwt: Signed JWT rejected: Another algorithm expected, or no matching key(s) found
+2026-04-21T14:00:17.569+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /api/hello
+2026-04-21T14:00:17.573+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-3] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-04-21T14:00:17.586+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-3] o.s.s.w.s.HttpSessionRequestCache        : Saved request http://localhost:8081/api/hello?continue to session
+2026-04-21T14:01:03.801+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-5] o.s.security.web.FilterChainProxy        : Securing GET /api/hello
+2026-04-21T14:01:03.802+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-5] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Failed to authenticate since the JWT was invalid
+2026-04-21T14:01:03.802+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-5] o.s.s.authentication.ProviderManager     : Authentication failed with provider JwtAuthenticationProvider since An error occurred while attempting to decode the Jwt: Signed JWT rejected: Another algorithm expected, or no matching key(s) found
+2026-04-21T14:04:39.030+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-7] o.s.security.web.FilterChainProxy        : Securing GET /api/hello
+2026-04-21T14:04:39.043+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-7] o.s.s.oauth2.jwt.JwtClaimValidator       : The iss claim is not valid
+2026-04-21T14:04:39.043+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-7] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Failed to authenticate since the JWT was invalid
+2026-04-21T14:04:39.043+07:00 DEBUG 83037 --- [spring-boot-docker] [http-nio-8081-exec-7] o.s.s.authentication.ProviderManager     : Authentication failed with provider JwtAuthenticationProvider since An error occurred while attempting to decode the Jwt: The iss claim is not valid
+2026-04-21T14:06:03.002+07:00  INFO 83037 --- [spring-boot-docker] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21T14:06:03.006+07:00  INFO 83037 --- [spring-boot-docker] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-04-21T14:06:23.682+07:00  INFO 83714 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : Starting SpringBootDockerApplicationTests using Java 21.0.10 with PID 83714 (started by louis in /Users/louis/Documents/bb-android/spring-poc/spring-boot-docker)
+2026-04-21T14:06:23.684+07:00  INFO 83714 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-04-21T14:06:24.007+07:00 DEBUG 83714 --- [spring-boot-docker] [Test worker] swordEncoderAuthenticationManagerBuilder : No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2026-04-21T14:06:24.041+07:00 DEBUG 83714 --- [spring-boot-docker] [Test worker] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CsrfFilter, LogoutFilter, OAuth2ProtectedResourceMetadataFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-04-21T14:06:24.073+07:00  INFO 83714 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : Started SpringBootDockerApplicationTests in 0.473 seconds (process running for 0.98)
+2026-04-21T14:06:28.508+07:00  INFO 83734 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : Starting SpringBootDockerApplicationKt v0.0.1-SNAPSHOT using Java 21.0.10 with PID 83734 (/Users/louis/Documents/bb-android/spring-poc/spring-boot-docker/build/libs/spring-boot-docker-0.0.1-SNAPSHOT.jar started by louis in /Users/louis/Documents/bb-android/spring-poc/spring-boot-docker)
+2026-04-21T14:06:28.509+07:00  INFO 83734 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : No active profile set, falling back to 1 default profile: "default"
+2026-04-21T14:06:28.771+07:00  INFO 83734 --- [spring-boot-docker] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-04-21T14:06:28.776+07:00  INFO 83734 --- [spring-boot-docker] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-21T14:06:28.776+07:00  INFO 83734 --- [spring-boot-docker] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21T14:06:28.787+07:00  INFO 83734 --- [spring-boot-docker] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 256 ms
+2026-04-21T14:06:28.974+07:00 DEBUG 83734 --- [spring-boot-docker] [main] swordEncoderAuthenticationManagerBuilder : No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2026-04-21T14:06:29.009+07:00 DEBUG 83734 --- [spring-boot-docker] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CsrfFilter, LogoutFilter, OAuth2ProtectedResourceMetadataFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-04-21T14:06:29.037+07:00  INFO 83734 --- [spring-boot-docker] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-04-21T14:06:29.044+07:00  INFO 83734 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : Started SpringBootDockerApplicationKt in 0.72 seconds (process running for 0.952)
+2026-04-21T14:06:33.902+07:00  INFO 83734 --- [spring-boot-docker] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21T14:06:33.902+07:00  INFO 83734 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-21T14:06:33.903+07:00  INFO 83734 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-04-21T14:06:33.906+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /api/hello
+2026-04-21T14:06:33.922+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : HTTP GET http://10.10.11.0:8080/realms/poc-realm/.well-known/openid-configuration
+2026-04-21T14:06:33.925+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Accept=[application/json, application/*+json]
+2026-04-21T14:06:33.953+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Response 200 OK
+2026-04-21T14:06:33.954+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Reading to [java.util.Map<java.lang.String, java.lang.Object>]
+2026-04-21T14:06:33.976+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : HTTP GET http://10.10.11.0:8080/realms/poc-realm/protocol/openid-connect/certs
+2026-04-21T14:06:33.976+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Accept=[text/plain, application/json, application/*+json, */*]
+2026-04-21T14:06:33.985+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Response 200 OK
+2026-04-21T14:06:33.986+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2026-04-21T14:06:34.016+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2026-04-21T14:06:34.017+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-1] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@be373ebe, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[SCOPE_openid, SCOPE_email, FactorGrantedAuthority [authority=FACTOR_BEARER, issuedAt=2026-04-21T07:06:34.016747Z], SCOPE_profile]]
+2026-04-21T14:06:34.018+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Secured GET /api/hello
+2026-04-21T14:06:34.023+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-04-21T14:06:34.024+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Secured GET /error
+2026-04-21T14:11:07.820+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /api/test
+2026-04-21T14:11:07.825+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-3] o.s.s.oauth2.jwt.JwtTimestampValidator   : Jwt expired at 2026-04-21T07:08:58Z
+2026-04-21T14:11:07.825+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-3] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Failed to authenticate since the JWT was invalid
+2026-04-21T14:11:07.828+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-3] o.s.s.authentication.ProviderManager     : Authentication failed with provider JwtAuthenticationProvider since An error occurred while attempting to decode the Jwt: Jwt expired at 2026-04-21T07:08:58Z
+2026-04-21T14:11:27.274+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-4] o.s.security.web.FilterChainProxy        : Securing GET /api/test
+2026-04-21T14:11:27.275+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-4] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-04-21T14:11:27.289+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-4] o.s.s.w.s.HttpSessionRequestCache        : Saved request http://localhost:8081/api/test?continue to session
+2026-04-21T14:11:42.053+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /api/test
+2026-04-21T14:11:42.056+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-6] er$RestTemplateWithNimbusDefaultTimeouts : HTTP GET http://10.10.11.0:8080/realms/poc-realm/protocol/openid-connect/certs
+2026-04-21T14:11:42.056+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-6] er$RestTemplateWithNimbusDefaultTimeouts : Accept=[text/plain, application/json, application/*+json, */*]
+2026-04-21T14:11:42.075+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-6] er$RestTemplateWithNimbusDefaultTimeouts : Response 200 OK
+2026-04-21T14:11:42.076+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-6] er$RestTemplateWithNimbusDefaultTimeouts : Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2026-04-21T14:11:42.078+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-6] o.s.s.oauth2.jwt.JwtTimestampValidator   : Jwt expired at 2026-04-21T07:08:58Z
+2026-04-21T14:11:42.078+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-6] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Failed to authenticate since the JWT was invalid
+2026-04-21T14:11:42.078+07:00 DEBUG 83734 --- [spring-boot-docker] [http-nio-8081-exec-6] o.s.s.authentication.ProviderManager     : Authentication failed with provider JwtAuthenticationProvider since An error occurred while attempting to decode the Jwt: Jwt expired at 2026-04-21T07:08:58Z
+2026-04-21T14:11:44.621+07:00  INFO 83734 --- [spring-boot-docker] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21T14:11:44.624+07:00  INFO 83734 --- [spring-boot-docker] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-04-21T14:11:48.134+07:00  INFO 84090 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : Starting SpringBootDockerApplicationTests using Java 21.0.10 with PID 84090 (started by louis in /Users/louis/Documents/bb-android/spring-poc/spring-boot-docker)
+2026-04-21T14:11:48.135+07:00  INFO 84090 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-04-21T14:11:48.470+07:00 DEBUG 84090 --- [spring-boot-docker] [Test worker] swordEncoderAuthenticationManagerBuilder : No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2026-04-21T14:11:48.501+07:00 DEBUG 84090 --- [spring-boot-docker] [Test worker] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CsrfFilter, LogoutFilter, OAuth2ProtectedResourceMetadataFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-04-21T14:11:48.532+07:00  INFO 84090 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : Started SpringBootDockerApplicationTests in 0.479 seconds (process running for 0.98)
+2026-04-21T14:12:12.060+07:00  INFO 84130 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : Starting SpringBootDockerApplicationKt v0.0.1-SNAPSHOT using Java 21.0.10 with PID 84130 (/Users/louis/Documents/bb-android/spring-poc/spring-boot-docker/build/libs/spring-boot-docker-0.0.1-SNAPSHOT.jar started by louis in /Users/louis/Documents/bb-android/spring-poc/spring-boot-docker)
+2026-04-21T14:12:12.062+07:00  INFO 84130 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : No active profile set, falling back to 1 default profile: "default"
+2026-04-21T14:12:12.385+07:00  INFO 84130 --- [spring-boot-docker] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-04-21T14:12:12.391+07:00  INFO 84130 --- [spring-boot-docker] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-21T14:12:12.391+07:00  INFO 84130 --- [spring-boot-docker] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21T14:12:12.403+07:00  INFO 84130 --- [spring-boot-docker] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 314 ms
+2026-04-21T14:12:12.633+07:00 DEBUG 84130 --- [spring-boot-docker] [main] swordEncoderAuthenticationManagerBuilder : No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2026-04-21T14:12:12.677+07:00 DEBUG 84130 --- [spring-boot-docker] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, CsrfFilter, LogoutFilter, OAuth2ProtectedResourceMetadataFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-04-21T14:12:12.703+07:00  INFO 84130 --- [spring-boot-docker] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-04-21T14:12:12.710+07:00  INFO 84130 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : Started SpringBootDockerApplicationKt in 0.856 seconds (process running for 1.134)
+2026-04-21T14:12:27.757+07:00  INFO 84130 --- [spring-boot-docker] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21T14:12:27.757+07:00  INFO 84130 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-21T14:12:27.758+07:00  INFO 84130 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-04-21T14:12:27.762+07:00 DEBUG 84130 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /api/test
+2026-04-21T14:12:27.781+07:00 DEBUG 84130 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : HTTP GET http://10.10.11.0:8080/realms/poc-realm/.well-known/openid-configuration
+2026-04-21T14:12:27.784+07:00 DEBUG 84130 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Accept=[application/json, application/*+json]
+2026-04-21T14:12:27.795+07:00 DEBUG 84130 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Response 200 OK
+2026-04-21T14:12:27.795+07:00 DEBUG 84130 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Reading to [java.util.Map<java.lang.String, java.lang.Object>]
+2026-04-21T14:12:27.820+07:00 DEBUG 84130 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : HTTP GET http://10.10.11.0:8080/realms/poc-realm/protocol/openid-connect/certs
+2026-04-21T14:12:27.820+07:00 DEBUG 84130 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Accept=[text/plain, application/json, application/*+json, */*]
+2026-04-21T14:12:27.823+07:00 DEBUG 84130 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Response 200 OK
+2026-04-21T14:12:27.824+07:00 DEBUG 84130 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2026-04-21T14:12:27.860+07:00 DEBUG 84130 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.s.oauth2.jwt.JwtTimestampValidator   : Jwt expired at 2026-04-21T07:08:58Z
+2026-04-21T14:12:27.861+07:00 DEBUG 84130 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Failed to authenticate since the JWT was invalid
+2026-04-21T14:12:27.861+07:00 DEBUG 84130 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.s.authentication.ProviderManager     : Authentication failed with provider JwtAuthenticationProvider since An error occurred while attempting to decode the Jwt: Jwt expired at 2026-04-21T07:08:58Z
+2026-04-21T14:13:59.889+07:00 DEBUG 84130 --- [spring-boot-docker] [http-nio-8081-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /api/hello
+2026-04-21T14:13:59.894+07:00 DEBUG 84130 --- [spring-boot-docker] [http-nio-8081-exec-2] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2026-04-21T14:13:59.894+07:00 DEBUG 84130 --- [spring-boot-docker] [http-nio-8081-exec-2] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@918e1f93, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[SCOPE_openid, SCOPE_email, FactorGrantedAuthority [authority=FACTOR_BEARER, issuedAt=2026-04-21T07:13:59.893322Z], SCOPE_profile]]
+2026-04-21T14:13:59.895+07:00 DEBUG 84130 --- [spring-boot-docker] [http-nio-8081-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /api/hello
+2026-04-21T14:13:59.903+07:00 DEBUG 84130 --- [spring-boot-docker] [http-nio-8081-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-04-21T14:13:59.903+07:00 DEBUG 84130 --- [spring-boot-docker] [http-nio-8081-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /error
+2026-04-21T14:14:05.861+07:00  INFO 84130 --- [spring-boot-docker] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21T14:14:05.866+07:00  INFO 84130 --- [spring-boot-docker] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-04-21T14:14:09.526+07:00  INFO 84283 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : Starting SpringBootDockerApplicationTests using Java 21.0.10 with PID 84283 (started by louis in /Users/louis/Documents/bb-android/spring-poc/spring-boot-docker)
+2026-04-21T14:14:09.527+07:00  INFO 84283 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-04-21T14:14:09.858+07:00 DEBUG 84283 --- [spring-boot-docker] [Test worker] swordEncoderAuthenticationManagerBuilder : No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2026-04-21T14:14:09.904+07:00 DEBUG 84283 --- [spring-boot-docker] [Test worker] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, OAuth2ProtectedResourceMetadataFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-04-21T14:14:09.983+07:00  INFO 84283 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : Started SpringBootDockerApplicationTests in 0.543 seconds (process running for 1.053)
+2026-04-21T14:14:13.238+07:00  INFO 84294 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : Starting SpringBootDockerApplicationKt v0.0.1-SNAPSHOT using Java 21.0.10 with PID 84294 (/Users/louis/Documents/bb-android/spring-poc/spring-boot-docker/build/libs/spring-boot-docker-0.0.1-SNAPSHOT.jar started by louis in /Users/louis/Documents/bb-android/spring-poc/spring-boot-docker)
+2026-04-21T14:14:13.239+07:00  INFO 84294 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : No active profile set, falling back to 1 default profile: "default"
+2026-04-21T14:14:13.637+07:00  INFO 84294 --- [spring-boot-docker] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-04-21T14:14:13.642+07:00  INFO 84294 --- [spring-boot-docker] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-21T14:14:13.642+07:00  INFO 84294 --- [spring-boot-docker] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21T14:14:13.652+07:00  INFO 84294 --- [spring-boot-docker] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 389 ms
+2026-04-21T14:14:13.712+07:00 DEBUG 84294 --- [spring-boot-docker] [main] swordEncoderAuthenticationManagerBuilder : No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2026-04-21T14:14:13.764+07:00 DEBUG 84294 --- [spring-boot-docker] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, OAuth2ProtectedResourceMetadataFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-04-21T14:14:13.848+07:00  INFO 84294 --- [spring-boot-docker] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-04-21T14:14:13.855+07:00  INFO 84294 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : Started SpringBootDockerApplicationKt in 0.796 seconds (process running for 1.032)
+2026-04-21T14:14:18.046+07:00  INFO 84294 --- [spring-boot-docker] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21T14:14:18.046+07:00  INFO 84294 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-21T14:14:18.047+07:00  INFO 84294 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-04-21T14:14:18.053+07:00 DEBUG 84294 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /api/hello
+2026-04-21T14:14:18.071+07:00 DEBUG 84294 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : HTTP GET http://10.10.11.0:8080/realms/poc-realm/.well-known/openid-configuration
+2026-04-21T14:14:18.074+07:00 DEBUG 84294 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Accept=[application/json, application/*+json]
+2026-04-21T14:14:18.085+07:00 DEBUG 84294 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Response 200 OK
+2026-04-21T14:14:18.086+07:00 DEBUG 84294 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Reading to [java.util.Map<java.lang.String, java.lang.Object>]
+2026-04-21T14:14:18.107+07:00 DEBUG 84294 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : HTTP GET http://10.10.11.0:8080/realms/poc-realm/protocol/openid-connect/certs
+2026-04-21T14:14:18.107+07:00 DEBUG 84294 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Accept=[text/plain, application/json, application/*+json, */*]
+2026-04-21T14:14:18.113+07:00 DEBUG 84294 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Response 200 OK
+2026-04-21T14:14:18.113+07:00 DEBUG 84294 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2026-04-21T14:14:18.144+07:00 DEBUG 84294 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2026-04-21T14:14:18.144+07:00 DEBUG 84294 --- [spring-boot-docker] [http-nio-8081-exec-1] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@918e1f93, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[SCOPE_openid, SCOPE_email, FactorGrantedAuthority [authority=FACTOR_BEARER, issuedAt=2026-04-21T07:14:18.144236Z], SCOPE_profile]]
+2026-04-21T14:14:18.145+07:00 DEBUG 84294 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Secured GET /api/hello
+2026-04-21T14:39:26.814+07:00  INFO 84294 --- [spring-boot-docker] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21T14:39:26.821+07:00  INFO 84294 --- [spring-boot-docker] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-04-21T14:40:04.591+07:00  INFO 86176 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : Starting SpringBootDockerApplicationTests using Java 21.0.10 with PID 86176 (started by louis in /Users/louis/Documents/bb-android/spring-poc/spring-boot-docker)
+2026-04-21T14:40:04.594+07:00  INFO 86176 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-04-21T14:40:04.901+07:00 DEBUG 86176 --- [spring-boot-docker] [Test worker] swordEncoderAuthenticationManagerBuilder : No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2026-04-21T14:40:04.945+07:00 DEBUG 86176 --- [spring-boot-docker] [Test worker] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, OAuth2ProtectedResourceMetadataFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-04-21T14:40:05.021+07:00  INFO 86176 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : Started SpringBootDockerApplicationTests in 0.516 seconds (process running for 1.03)
+2026-04-21T14:40:08.201+07:00  INFO 86194 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : Starting SpringBootDockerApplicationKt v0.0.1-SNAPSHOT using Java 21.0.10 with PID 86194 (/Users/louis/Documents/bb-android/spring-poc/spring-boot-docker/build/libs/spring-boot-docker-0.0.1-SNAPSHOT.jar started by louis in /Users/louis/Documents/bb-android/spring-poc/spring-boot-docker)
+2026-04-21T14:40:08.203+07:00  INFO 86194 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : No active profile set, falling back to 1 default profile: "default"
+2026-04-21T14:40:08.621+07:00  INFO 86194 --- [spring-boot-docker] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-04-21T14:40:08.626+07:00  INFO 86194 --- [spring-boot-docker] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-21T14:40:08.627+07:00  INFO 86194 --- [spring-boot-docker] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21T14:40:08.637+07:00  INFO 86194 --- [spring-boot-docker] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 406 ms
+2026-04-21T14:40:08.695+07:00 DEBUG 86194 --- [spring-boot-docker] [main] swordEncoderAuthenticationManagerBuilder : No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2026-04-21T14:40:08.740+07:00 DEBUG 86194 --- [spring-boot-docker] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, OAuth2ProtectedResourceMetadataFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-04-21T14:40:08.831+07:00  INFO 86194 --- [spring-boot-docker] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-04-21T14:40:08.838+07:00  INFO 86194 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : Started SpringBootDockerApplicationKt in 0.825 seconds (process running for 1.053)
+2026-04-21T14:40:11.263+07:00  INFO 86194 --- [spring-boot-docker] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21T14:40:11.263+07:00  INFO 86194 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-21T14:40:11.264+07:00  INFO 86194 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-04-21T14:40:11.267+07:00 DEBUG 86194 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /api/hello
+2026-04-21T14:40:11.283+07:00 DEBUG 86194 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : HTTP GET http://10.10.11.0:8080/realms/poc-realm/.well-known/openid-configuration
+2026-04-21T14:40:11.286+07:00 DEBUG 86194 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Accept=[application/json, application/*+json]
+2026-04-21T14:40:11.314+07:00 DEBUG 86194 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Response 200 OK
+2026-04-21T14:40:11.314+07:00 DEBUG 86194 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Reading to [java.util.Map<java.lang.String, java.lang.Object>]
+2026-04-21T14:40:11.333+07:00 DEBUG 86194 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : HTTP GET http://10.10.11.0:8080/realms/poc-realm/protocol/openid-connect/certs
+2026-04-21T14:40:11.334+07:00 DEBUG 86194 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Accept=[text/plain, application/json, application/*+json, */*]
+2026-04-21T14:40:11.341+07:00 DEBUG 86194 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Response 200 OK
+2026-04-21T14:40:11.341+07:00 DEBUG 86194 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2026-04-21T14:40:11.370+07:00 DEBUG 86194 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.s.oauth2.jwt.JwtTimestampValidator   : Jwt expired at 2026-04-21T07:18:32Z
+2026-04-21T14:40:11.370+07:00 DEBUG 86194 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Failed to authenticate since the JWT was invalid
+2026-04-21T14:40:11.371+07:00 DEBUG 86194 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.s.authentication.ProviderManager     : Authentication failed with provider JwtAuthenticationProvider since An error occurred while attempting to decode the Jwt: Jwt expired at 2026-04-21T07:18:32Z
+2026-04-21T14:40:11.372+07:00 DEBUG 86194 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-04-21T14:40:11.373+07:00 DEBUG 86194 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.s.w.a.AnonymousAuthenticationFilter  : Set SecurityContextHolder to anonymous SecurityContext
+2026-04-21T14:40:55.218+07:00  INFO 86194 --- [spring-boot-docker] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21T14:40:55.225+07:00  INFO 86194 --- [spring-boot-docker] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-04-21T14:40:59.815+07:00  INFO 86293 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : Starting SpringBootDockerApplicationTests using Java 21.0.10 with PID 86293 (started by louis in /Users/louis/Documents/bb-android/spring-poc/spring-boot-docker)
+2026-04-21T14:40:59.816+07:00  INFO 86293 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-04-21T14:41:00.134+07:00 DEBUG 86293 --- [spring-boot-docker] [Test worker] swordEncoderAuthenticationManagerBuilder : No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2026-04-21T14:41:00.177+07:00 DEBUG 86293 --- [spring-boot-docker] [Test worker] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, OAuth2ProtectedResourceMetadataFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-04-21T14:41:00.255+07:00  INFO 86293 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : Started SpringBootDockerApplicationTests in 0.524 seconds (process running for 1.021)
+2026-04-21T14:41:03.233+07:00  INFO 86304 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : Starting SpringBootDockerApplicationKt v0.0.1-SNAPSHOT using Java 21.0.10 with PID 86304 (/Users/louis/Documents/bb-android/spring-poc/spring-boot-docker/build/libs/spring-boot-docker-0.0.1-SNAPSHOT.jar started by louis in /Users/louis/Documents/bb-android/spring-poc/spring-boot-docker)
+2026-04-21T14:41:03.237+07:00  INFO 86304 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : No active profile set, falling back to 1 default profile: "default"
+2026-04-21T14:41:03.634+07:00  INFO 86304 --- [spring-boot-docker] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-04-21T14:41:03.639+07:00  INFO 86304 --- [spring-boot-docker] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-21T14:41:03.639+07:00  INFO 86304 --- [spring-boot-docker] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21T14:41:03.649+07:00  INFO 86304 --- [spring-boot-docker] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 386 ms
+2026-04-21T14:41:03.699+07:00 DEBUG 86304 --- [spring-boot-docker] [main] swordEncoderAuthenticationManagerBuilder : No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2026-04-21T14:41:03.749+07:00 DEBUG 86304 --- [spring-boot-docker] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, OAuth2ProtectedResourceMetadataFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-04-21T14:41:03.838+07:00  INFO 86304 --- [spring-boot-docker] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-04-21T14:41:03.845+07:00  INFO 86304 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : Started SpringBootDockerApplicationKt in 0.799 seconds (process running for 1.027)
+2026-04-21T14:41:08.025+07:00  INFO 86304 --- [spring-boot-docker] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21T14:41:08.026+07:00  INFO 86304 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-21T14:41:08.026+07:00  INFO 86304 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-04-21T14:41:08.029+07:00 DEBUG 86304 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /api/hello
+2026-04-21T14:41:08.046+07:00 DEBUG 86304 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : HTTP GET http://10.10.11.0:8080/realms/poc-realm/.well-known/openid-configuration
+2026-04-21T14:41:08.049+07:00 DEBUG 86304 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Accept=[application/json, application/*+json]
+2026-04-21T14:41:08.058+07:00 DEBUG 86304 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Response 200 OK
+2026-04-21T14:41:08.059+07:00 DEBUG 86304 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Reading to [java.util.Map<java.lang.String, java.lang.Object>]
+2026-04-21T14:41:08.080+07:00 DEBUG 86304 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : HTTP GET http://10.10.11.0:8080/realms/poc-realm/protocol/openid-connect/certs
+2026-04-21T14:41:08.080+07:00 DEBUG 86304 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Accept=[text/plain, application/json, application/*+json, */*]
+2026-04-21T14:41:08.083+07:00 DEBUG 86304 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Response 200 OK
+2026-04-21T14:41:08.083+07:00 DEBUG 86304 --- [spring-boot-docker] [http-nio-8081-exec-1] er$RestTemplateWithNimbusDefaultTimeouts : Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2026-04-21T14:41:08.114+07:00 DEBUG 86304 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.s.oauth2.jwt.JwtTimestampValidator   : Jwt expired at 2026-04-21T07:18:32Z
+2026-04-21T14:41:08.115+07:00 DEBUG 86304 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Failed to authenticate since the JWT was invalid
+2026-04-21T14:41:08.115+07:00 DEBUG 86304 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.s.authentication.ProviderManager     : Authentication failed with provider JwtAuthenticationProvider since An error occurred while attempting to decode the Jwt: Jwt expired at 2026-04-21T07:18:32Z
+2026-04-21T14:41:08.118+07:00 DEBUG 86304 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-04-21T14:42:17.953+07:00 DEBUG 86304 --- [spring-boot-docker] [http-nio-8081-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /api/hello
+2026-04-21T14:42:17.954+07:00 DEBUG 86304 --- [spring-boot-docker] [http-nio-8081-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /error
+2026-04-21T14:44:55.192+07:00  INFO 86304 --- [spring-boot-docker] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21T14:44:55.199+07:00  INFO 86304 --- [spring-boot-docker] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-04-21T14:56:09.498+07:00  INFO 87636 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : Starting SpringBootDockerApplicationTests using Java 21.0.10 with PID 87636 (started by louis in /Users/louis/Documents/bb-android/spring-poc/spring-boot-docker)
+2026-04-21T14:56:09.499+07:00  INFO 87636 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-04-21T14:56:09.600+07:00  WARN 87636 --- [spring-boot-docker] [Test worker] o.s.w.c.s.GenericWebApplicationContext   : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.support.BeanDefinitionOverrideException: Invalid bean definition with name 'jwtAuthenticationConverter' defined in class path resource [com/example/spring_boot_docker/JwtAuthenticationConverter.class]: Cannot register bean definition [Root bean: class=null; scope=; abstract=false; lazyInit=null; autowireMode=3; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=jwtAuthenticationConverter; factoryMethodName=jwtAuthenticationConverter; initMethodNames=null; destroyMethodNames=[(inferred)]; defined in class path resource [com/example/spring_boot_docker/JwtAuthenticationConverter.class]] for bean 'jwtAuthenticationConverter' since there is already [Generic bean: class=com.example.spring_boot_docker.JwtAuthenticationConverter; scope=singleton; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [/Users/louis/Documents/bb-android/spring-poc/spring-boot-docker/build/classes/kotlin/main/com/example/spring_boot_docker/JwtAuthenticationConverter.class]] bound.
+2026-04-21T14:56:09.605+07:00  INFO 87636 --- [spring-boot-docker] [Test worker] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-04-21T14:56:09.609+07:00 ERROR 87636 --- [spring-boot-docker] [Test worker] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+The bean 'jwtAuthenticationConverter', defined in class path resource [com/example/spring_boot_docker/JwtAuthenticationConverter.class], could not be registered. A bean with that name has already been defined in file [/Users/louis/Documents/bb-android/spring-poc/spring-boot-docker/build/classes/kotlin/main/com/example/spring_boot_docker/JwtAuthenticationConverter.class] and overriding is disabled.
+
+Action:
+
+Consider renaming one of the beans or enabling overriding by setting spring.main.allow-bean-definition-overriding=true
+
+2026-04-21T14:56:09.610+07:00  WARN 87636 --- [spring-boot-docker] [Test worker] o.s.test.context.TestContextManager      : Caught exception while allowing TestExecutionListener [org.springframework.test.context.web.ServletTestExecutionListener] to prepare test instance [com.example.spring_boot_docker.SpringBootDockerApplicationTests@21f7e537]
+
+java.lang.IllegalStateException: Failed to load ApplicationContext for [WebMergedContextConfiguration@5c4cc644 testClass = com.example.spring_boot_docker.SpringBootDockerApplicationTests, locations = [], classes = [com.example.spring_boot_docker.SpringBootDockerApplication], contextInitializerClasses = [], activeProfiles = [], propertySourceDescriptors = [], propertySourceProperties = ["org.springframework.boot.test.context.SpringBootTestContextBootstrapper=true"], contextCustomizers = [org.springframework.boot.webmvc.test.autoconfigure.WebDriverContextCustomizer@48b22fd4, org.springframework.boot.test.autoconfigure.OnFailureConditionReportContextCustomizerFactory$OnFailureConditionReportContextCustomizer@2bac9ba, org.springframework.boot.test.context.PropertyMappingContextCustomizer@0, org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@109d724c, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@1948ea69, org.springframework.boot.web.server.context.SpringBootTestRandomPortContextCustomizer@6ed06f69, org.springframework.test.context.support.DynamicPropertiesContextCustomizer@0, org.springframework.boot.test.context.SpringBootTestAnnotation@8147d7ff], resourceBasePath = "src/main/webapp", contextLoader = org.springframework.boot.test.context.SpringBootContextLoader, parent = null]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.lambda$loadContext$0(DefaultCacheAwareContextLoaderDelegate.java:195) ~[spring-test-7.0.6.jar:7.0.6]
+	at org.springframework.test.context.cache.DefaultContextCache.put(DefaultContextCache.java:214) ~[spring-test-7.0.6.jar:7.0.6]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:160) ~[spring-test-7.0.6.jar:7.0.6]
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:128) ~[spring-test-7.0.6.jar:7.0.6]
+	at org.springframework.test.context.web.ServletTestExecutionListener.setUpRequestContextIfNecessary(ServletTestExecutionListener.java:200) ~[spring-test-7.0.6.jar:7.0.6]
+	at org.springframework.test.context.web.ServletTestExecutionListener.prepareTestInstance(ServletTestExecutionListener.java:139) ~[spring-test-7.0.6.jar:7.0.6]
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260) ~[spring-test-7.0.6.jar:7.0.6]
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:210) ~[spring-test-7.0.6.jar:7.0.6]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$1(ClassBasedTestDescriptor.java:423) ~[junit-jupiter-engine-6.0.3.jar:6.0.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:428) ~[junit-jupiter-engine-6.0.3.jar:6.0.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$0(ClassBasedTestDescriptor.java:422) ~[junit-jupiter-engine-6.0.3.jar:6.0.3]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(Unknown Source) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(Unknown Source) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(Unknown Source) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(Unknown Source) ~[na:na]
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(Unknown Source) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(Unknown Source) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(Unknown Source) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(Unknown Source) ~[na:na]
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(Unknown Source) ~[na:na]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(Unknown Source) ~[na:na]
+	at java.base/java.util.stream.ReferencePipeline.forEach(Unknown Source) ~[na:na]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:422) ~[junit-jupiter-engine-6.0.3.jar:6.0.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$0(ClassBasedTestDescriptor.java:334) ~[junit-jupiter-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:333) ~[junit-jupiter-engine-6.0.3.jar:6.0.3]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$1(ClassBasedTestDescriptor.java:322) ~[junit-jupiter-engine-6.0.3.jar:6.0.3]
+	at java.base/java.util.Optional.orElseGet(Unknown Source) ~[na:na]
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$0(ClassBasedTestDescriptor.java:321) ~[junit-jupiter-engine-6.0.3.jar:6.0.3]
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:27) ~[junit-jupiter-engine-6.0.3.jar:6.0.3]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$0(TestMethodTestDescriptor.java:127) ~[junit-jupiter-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:126) ~[junit-jupiter-engine-6.0.3.jar:6.0.3]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:70) ~[junit-jupiter-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$0(NodeTestTask.java:144) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:144) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:110) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at java.base/java.util.ArrayList.forEach(Unknown Source) ~[na:na]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at java.base/java.util.ArrayList.forEach(Unknown Source) ~[na:na]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:36) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:52) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:58) ~[junit-platform-engine-6.0.3.jar:6.0.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:246) ~[junit-platform-launcher-6.0.3.jar:6.0.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:218) ~[junit-platform-launcher-6.0.3.jar:6.0.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:179) ~[junit-platform-launcher-6.0.3.jar:6.0.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:108) ~[junit-platform-launcher-6.0.3.jar:6.0.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:66) ~[junit-platform-launcher-6.0.3.jar:6.0.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:157) ~[junit-platform-launcher-6.0.3.jar:6.0.3]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65) ~[junit-platform-launcher-6.0.3.jar:6.0.3]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:125) ~[junit-platform-launcher-6.0.3.jar:6.0.3]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114) ~[junit-platform-launcher-6.0.3.jar:6.0.3]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:93) ~[junit-platform-launcher-6.0.3.jar:6.0.3]
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:48) ~[junit-platform-launcher-6.0.3.jar:6.0.3]
+	at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$0(InterceptingLauncher.java:41) ~[junit-platform-launcher-6.0.3.jar:6.0.3]
+	at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25) ~[junit-platform-launcher-6.0.3.jar:6.0.3]
+	at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:40) ~[junit-platform-launcher-6.0.3.jar:6.0.3]
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:48) ~[junit-platform-launcher-6.0.3.jar:6.0.3]
+	at org.gradle.api.internal.tasks.testing.junitplatform.JUnitPlatformTestDefinitionProcessor$CollectThenExecuteTestDefinitionConsumer.processAllTestDefinitions(JUnitPlatformTestDefinitionProcessor.java:179) ~[na:na]
+	at org.gradle.api.internal.tasks.testing.junitplatform.JUnitPlatformTestDefinitionProcessor$CollectThenExecuteTestDefinitionConsumer.access$000(JUnitPlatformTestDefinitionProcessor.java:122) ~[na:na]
+	at org.gradle.api.internal.tasks.testing.junitplatform.JUnitPlatformTestDefinitionProcessor.stop(JUnitPlatformTestDefinitionProcessor.java:116) ~[na:na]
+	at org.gradle.api.internal.tasks.testing.SuiteTestDefinitionProcessor.stop(SuiteTestDefinitionProcessor.java:63) ~[na:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[na:na]
+	at org.gradle.internal.dispatch.MethodInvocation.invokeOn(MethodInvocation.java:77) ~[na:na]
+	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:28) ~[na:na]
+	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:19) ~[na:na]
+	at org.gradle.internal.dispatch.ContextClassLoaderDispatch.dispatch(ContextClassLoaderDispatch.java:33) ~[na:na]
+	at org.gradle.internal.dispatch.ProxyDispatchAdapter$DispatchingInvocationHandler.invoke(ProxyDispatchAdapter.java:88) ~[na:na]
+	at jdk.proxy1/jdk.proxy1.$Proxy4.stop(Unknown Source) ~[na:na]
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker$3.run(TestWorker.java:195) ~[na:na]
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.executeAndMaintainThreadName(TestWorker.java:126) ~[na:na]
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.execute(TestWorker.java:103) ~[na:na]
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.execute(TestWorker.java:63) ~[na:na]
+	at org.gradle.process.internal.worker.child.ActionExecutionWorker.execute(ActionExecutionWorker.java:56) ~[na:na]
+	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:122) ~[na:na]
+	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:72) ~[na:na]
+	at worker.org.gradle.process.internal.worker.GradleWorkerMain.run(GradleWorkerMain.java:69) ~[gradle-worker.jar:na]
+	at worker.org.gradle.process.internal.worker.GradleWorkerMain.main(GradleWorkerMain.java:74) ~[gradle-worker.jar:na]
+Caused by: org.springframework.beans.factory.support.BeanDefinitionOverrideException: Invalid bean definition with name 'jwtAuthenticationConverter' defined in class path resource [com/example/spring_boot_docker/JwtAuthenticationConverter.class]: Cannot register bean definition [Root bean: class=null; scope=; abstract=false; lazyInit=null; autowireMode=3; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=jwtAuthenticationConverter; factoryMethodName=jwtAuthenticationConverter; initMethodNames=null; destroyMethodNames=[(inferred)]; defined in class path resource [com/example/spring_boot_docker/JwtAuthenticationConverter.class]] for bean 'jwtAuthenticationConverter' since there is already [Generic bean: class=com.example.spring_boot_docker.JwtAuthenticationConverter; scope=singleton; abstract=false; lazyInit=null; autowireMode=0; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=null; factoryMethodName=null; initMethodNames=null; destroyMethodNames=null; defined in file [/Users/louis/Documents/bb-android/spring-poc/spring-boot-docker/build/classes/kotlin/main/com/example/spring_boot_docker/JwtAuthenticationConverter.class]] bound.
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.registerBeanDefinition(DefaultListableBeanFactory.java:1264) ~[spring-beans-7.0.6.jar:7.0.6]
+	at org.springframework.context.annotation.ConfigurationClassBeanDefinitionReader.loadBeanDefinitionsForBeanMethod(ConfigurationClassBeanDefinitionReader.java:309) ~[spring-context-7.0.6.jar:7.0.6]
+	at org.springframework.context.annotation.ConfigurationClassBeanDefinitionReader.loadBeanDefinitionsForConfigurationClass(ConfigurationClassBeanDefinitionReader.java:148) ~[spring-context-7.0.6.jar:7.0.6]
+	at org.springframework.context.annotation.ConfigurationClassBeanDefinitionReader.loadBeanDefinitions(ConfigurationClassBeanDefinitionReader.java:124) ~[spring-context-7.0.6.jar:7.0.6]
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:464) ~[spring-context-7.0.6.jar:7.0.6]
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:316) ~[spring-context-7.0.6.jar:7.0.6]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:349) ~[spring-context-7.0.6.jar:7.0.6]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:118) ~[spring-context-7.0.6.jar:7.0.6]
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:795) ~[spring-context-7.0.6.jar:7.0.6]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:603) ~[spring-context-7.0.6.jar:7.0.6]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756) ~[spring-boot-4.0.5.jar:4.0.5]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445) ~[spring-boot-4.0.5.jar:4.0.5]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321) ~[spring-boot-4.0.5.jar:4.0.5]
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$2(SpringBootContextLoader.java:155) ~[spring-boot-test-4.0.5.jar:4.0.5]
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58) ~[spring-core-7.0.6.jar:7.0.6]
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46) ~[spring-core-7.0.6.jar:7.0.6]
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1465) ~[spring-boot-4.0.5.jar:4.0.5]
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:600) ~[spring-boot-test-4.0.5.jar:4.0.5]
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:155) ~[spring-boot-test-4.0.5.jar:4.0.5]
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:114) ~[spring-boot-test-4.0.5.jar:4.0.5]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:247) ~[spring-test-7.0.6.jar:7.0.6]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.lambda$loadContext$0(DefaultCacheAwareContextLoaderDelegate.java:167) ~[spring-test-7.0.6.jar:7.0.6]
+	... 96 common frames omitted
+
+2026-04-21T14:56:46.199+07:00  INFO 87697 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : Starting SpringBootDockerApplicationTests using Java 21.0.10 with PID 87697 (started by louis in /Users/louis/Documents/bb-android/spring-poc/spring-boot-docker)
+2026-04-21T14:56:46.200+07:00  INFO 87697 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-04-21T14:56:46.512+07:00 DEBUG 87697 --- [spring-boot-docker] [Test worker] swordEncoderAuthenticationManagerBuilder : No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2026-04-21T14:56:46.557+07:00 DEBUG 87697 --- [spring-boot-docker] [Test worker] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, OAuth2ProtectedResourceMetadataFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-04-21T14:56:46.633+07:00  INFO 87697 --- [spring-boot-docker] [Test worker] c.e.s.SpringBootDockerApplicationTests   : Started SpringBootDockerApplicationTests in 0.52 seconds (process running for 1.018)
+2026-04-21T14:56:53.711+07:00  INFO 87718 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : Starting SpringBootDockerApplicationKt v0.0.1-SNAPSHOT using Java 21.0.10 with PID 87718 (/Users/louis/Documents/bb-android/spring-poc/spring-boot-docker/build/libs/spring-boot-docker-0.0.1-SNAPSHOT.jar started by louis in /Users/louis/Documents/bb-android/spring-poc/spring-boot-docker)
+2026-04-21T14:56:53.712+07:00  INFO 87718 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : No active profile set, falling back to 1 default profile: "default"
+2026-04-21T14:56:54.098+07:00  INFO 87718 --- [spring-boot-docker] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-04-21T14:56:54.103+07:00  INFO 87718 --- [spring-boot-docker] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-21T14:56:54.103+07:00  INFO 87718 --- [spring-boot-docker] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21T14:56:54.113+07:00  INFO 87718 --- [spring-boot-docker] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 377 ms
+2026-04-21T14:56:54.166+07:00 DEBUG 87718 --- [spring-boot-docker] [main] swordEncoderAuthenticationManagerBuilder : No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2026-04-21T14:56:54.210+07:00 DEBUG 87718 --- [spring-boot-docker] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, OAuth2ProtectedResourceMetadataFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-04-21T14:56:54.300+07:00  INFO 87718 --- [spring-boot-docker] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-04-21T14:56:54.308+07:00  INFO 87718 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : Started SpringBootDockerApplicationKt in 0.78 seconds (process running for 1.005)
+2026-04-21T14:56:56.821+07:00  INFO 87718 --- [spring-boot-docker] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21T14:56:56.822+07:00  INFO 87718 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-21T14:56:56.822+07:00  INFO 87718 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-04-21T14:56:56.826+07:00 DEBUG 87718 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /api/hello
+2026-04-21T14:58:41.969+07:00 DEBUG 87718 --- [spring-boot-docker] [http-nio-8081-exec-2] o.s.security.web.FilterChainProxy        : Securing GET /api/hello
+2026-04-21T14:58:41.993+07:00 DEBUG 87718 --- [spring-boot-docker] [http-nio-8081-exec-2] er$RestTemplateWithNimbusDefaultTimeouts : HTTP GET http://10.10.11.0:8080/realms/poc-realm/.well-known/openid-configuration
+2026-04-21T14:58:41.996+07:00 DEBUG 87718 --- [spring-boot-docker] [http-nio-8081-exec-2] er$RestTemplateWithNimbusDefaultTimeouts : Accept=[application/json, application/*+json]
+2026-04-21T14:58:42.005+07:00 DEBUG 87718 --- [spring-boot-docker] [http-nio-8081-exec-2] er$RestTemplateWithNimbusDefaultTimeouts : Response 200 OK
+2026-04-21T14:58:42.006+07:00 DEBUG 87718 --- [spring-boot-docker] [http-nio-8081-exec-2] er$RestTemplateWithNimbusDefaultTimeouts : Reading to [java.util.Map<java.lang.String, java.lang.Object>]
+2026-04-21T14:58:42.027+07:00 DEBUG 87718 --- [spring-boot-docker] [http-nio-8081-exec-2] er$RestTemplateWithNimbusDefaultTimeouts : HTTP GET http://10.10.11.0:8080/realms/poc-realm/protocol/openid-connect/certs
+2026-04-21T14:58:42.027+07:00 DEBUG 87718 --- [spring-boot-docker] [http-nio-8081-exec-2] er$RestTemplateWithNimbusDefaultTimeouts : Accept=[text/plain, application/json, application/*+json, */*]
+2026-04-21T14:58:42.031+07:00 DEBUG 87718 --- [spring-boot-docker] [http-nio-8081-exec-2] er$RestTemplateWithNimbusDefaultTimeouts : Response 200 OK
+2026-04-21T14:58:42.031+07:00 DEBUG 87718 --- [spring-boot-docker] [http-nio-8081-exec-2] er$RestTemplateWithNimbusDefaultTimeouts : Reading to [java.lang.String] as "application/json;charset=UTF-8"
+2026-04-21T14:58:42.062+07:00 DEBUG 87718 --- [spring-boot-docker] [http-nio-8081-exec-2] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Authenticated token
+2026-04-21T14:58:42.063+07:00 DEBUG 87718 --- [spring-boot-docker] [http-nio-8081-exec-2] .s.r.w.a.BearerTokenAuthenticationFilter : Set SecurityContextHolder to JwtAuthenticationToken [Principal=org.springframework.security.oauth2.jwt.Jwt@ba6a5075, Credentials=[PROTECTED], Authenticated=true, Details=WebAuthenticationDetails [RemoteIpAddress=0:0:0:0:0:0:0:1, SessionId=null], Granted Authorities=[FactorGrantedAuthority [authority=FACTOR_BEARER, issuedAt=2026-04-21T07:58:42.062234Z], SCOPE_openid, SCOPE_email, SCOPE_profile]]
+2026-04-21T14:58:42.063+07:00 DEBUG 87718 --- [spring-boot-docker] [http-nio-8081-exec-2] o.s.security.web.FilterChainProxy        : Secured GET /api/hello
+2026-04-21T14:58:56.135+07:00 DEBUG 87718 --- [spring-boot-docker] [http-nio-8081-exec-3] o.s.security.web.FilterChainProxy        : Securing GET /api/hello
+2026-04-21T14:58:56.137+07:00 DEBUG 87718 --- [spring-boot-docker] [http-nio-8081-exec-3] o.s.s.o.s.r.a.JwtAuthenticationProvider  : Failed to authenticate since the JWT was invalid
+2026-04-21T14:58:56.138+07:00 DEBUG 87718 --- [spring-boot-docker] [http-nio-8081-exec-3] o.s.s.authentication.ProviderManager     : Authentication failed with provider JwtAuthenticationProvider since An error occurred while attempting to decode the Jwt: Signed JWT rejected: Invalid signature
+2026-04-21T14:59:20.868+07:00 DEBUG 87718 --- [spring-boot-docker] [http-nio-8081-exec-6] o.s.security.web.FilterChainProxy        : Securing GET /api/hello
+2026-04-21T14:59:48.563+07:00 DEBUG 87718 --- [spring-boot-docker] [http-nio-8081-exec-8] o.s.security.web.FilterChainProxy        : Securing GET /api/hello
+2026-04-21T18:50:24.063+07:00  INFO 87718 --- [spring-boot-docker] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21T18:50:24.074+07:00  INFO 87718 --- [spring-boot-docker] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-04-21T19:59:06.386+07:00  INFO 1416 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : Starting SpringBootDockerApplicationKt v0.0.1-SNAPSHOT using Java 21.0.10 with PID 1416 (/Users/louis/Documents/bb-android/spring-poc/spring-boot-docker/build/libs/spring-boot-docker-0.0.1-SNAPSHOT.jar started by louis in /Users/louis/Documents/bb-android/spring-poc/spring-boot-docker)
+2026-04-21T19:59:06.388+07:00  INFO 1416 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : No active profile set, falling back to 1 default profile: "default"
+2026-04-21T19:59:06.829+07:00  INFO 1416 --- [spring-boot-docker] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-04-21T19:59:06.835+07:00  INFO 1416 --- [spring-boot-docker] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-21T19:59:06.835+07:00  INFO 1416 --- [spring-boot-docker] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21T19:59:06.846+07:00  INFO 1416 --- [spring-boot-docker] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 432 ms
+2026-04-21T19:59:06.901+07:00 DEBUG 1416 --- [spring-boot-docker] [main] swordEncoderAuthenticationManagerBuilder : No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+2026-04-21T19:59:06.953+07:00 DEBUG 1416 --- [spring-boot-docker] [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with filters: DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, OAuth2ProtectedResourceMetadataFilter, BearerTokenAuthenticationFilter, AuthenticationFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+2026-04-21T19:59:07.049+07:00  INFO 1416 --- [spring-boot-docker] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-04-21T19:59:07.056+07:00  INFO 1416 --- [spring-boot-docker] [main] c.e.s.SpringBootDockerApplicationKt      : Started SpringBootDockerApplicationKt in 0.864 seconds (process running for 1.115)
+2026-04-21T20:02:36.884+07:00  INFO 1416 --- [spring-boot-docker] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21T20:02:36.885+07:00  INFO 1416 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-21T20:02:36.887+07:00  INFO 1416 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-04-21T20:02:36.895+07:00 DEBUG 1416 --- [spring-boot-docker] [http-nio-8081-exec-1] o.s.security.web.FilterChainProxy        : Securing GET /api/hello
